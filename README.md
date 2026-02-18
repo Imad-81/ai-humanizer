@@ -67,4 +67,4 @@ A fast, non-LLM alternative that introduces human-like "imperfections" (subtle t
 - `textstat` (for readability metrics)
 
 ---
-*Created by Antigravity AI*
+
